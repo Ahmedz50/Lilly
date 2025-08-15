@@ -1,0 +1,333 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lally Crochet | لينا كمال — كروشيه يدوي يُحاك بحب</title>
+  <meta name="description" content="Lally Crochet — إبداعات كروشيه يدوية من لينا كمال. قطع مصنوعة حسب الطلب للهدايا والمناسبات والديكور. اطلب تصميمك الآن بسهولة."/>
+  <meta property="og:title" content="Lally Crochet | لينا كمال" />
+  <meta property="og:description" content="كروشيه يدوي يُحاك بحب — اطلب تصميمك الخاص الآن" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta name="theme-color" content="#F297A0" />  <!-- Alexandria Font -->  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+    :root{
+      --primrose:#F297A0; /* PRIMROSE GARDEN */
+      --pinktone:#F9D0CE; /* PINKTONE */
+      --lime:#B6BB79; /* LIME LOLLIPOP */
+      --yucca:#F3EBD8; /* YUCCA WHITE */
+      --ink:#3a3a3a;
+      --ink-soft:#5c5c5c;
+      --white:#fff;
+      --radius:18px;
+      --shadow:0 10px 25px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:'Alexandria',system-ui,-apple-system,BlinkMacSystemFont;line-height:1.7;color:var(--ink);background:linear-gradient(180deg,var(--yucca),#fff 50%,var(--pinktone) 150%);}
+
+    /* Pattern dots */
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(rgba(0,0,0,.03) 1px, transparent 1px);background-size:14px 14px;}
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;height:auto;display:block;border-radius:12px}
+
+    .container{width:min(1120px,92%);margin-inline:auto}
+
+    /* Header */
+    header{position:sticky;top:0;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);z-index:9;border-bottom:1px solid rgba(0,0,0,.05)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    .brand{display:flex;gap:.6rem;align-items:center}
+    .logo{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--primrose),var(--pinktone));color:#fff;font-weight:800}
+    .brand h1{font-size:1.05rem;margin:0;line-height:1}
+    .brand small{color:#666}
+    .nav-actions{display:flex;gap:.6rem}
+    .btn{padding:.7rem 1rem;border-radius:999px;border:0;cursor:pointer;font-weight:700;box-shadow:var(--shadow);transition:.25s ease;display:inline-flex;align-items:center;gap:.5rem}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:linear-gradient(135deg,var(--primrose),var(--pinktone));color:#fff}
+    .btn-ghost{background:#fff;color:var(--ink);border:1px solid rgba(0,0,0,.08)}
+
+    /* Hero */
+    .hero{display:grid;gap:1.4rem;align-items:center;padding:44px 0 28px}
+    .hero-badges{display:flex;gap:.6rem;flex-wrap:wrap}
+    .badge{background:var(--yucca);border:1px dashed var(--lime);color:#536036;padding:.45rem .8rem;border-radius:999px;font-weight:600}
+    .title{font-size:clamp(1.6rem,3.4vw,2.8rem);line-height:1.7;margin:6px 0px}
+    .subtitle{color:var(--ink-soft);margin:.4rem 0 0;font-size:clamp(1rem,1.6vw,1.2rem)}
+    .cta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+
+    .hero-card{border-radius:var(--radius);padding:1rem;background:linear-gradient(135deg,var(--pinktone),#fff);border:1px solid rgba(0,0,0,.06);box-shadow:var(--shadow)}
+
+    /* Sections */
+    section{padding:60px 0}
+    .section-title{font-size:1.4rem;margin:0 0 18px;}
+    .grid{display:grid;gap:1rem}
+    .grid-2{grid-template-columns:1fr}
+    .grid-3{grid-template-columns:1fr}
+
+    /* Feature cards */
+    .card{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);transition:.25s}
+    .card:hover{transform:translateY(-4px)}
+    .icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:var(--yucca);color:#536036;margin-bottom:8px}
+    .emph{color:#536036;font-weight:800}
+
+    /* Gallery */
+    .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:10px}
+    .chip{padding:.4rem .8rem;border-radius:999px;border:1px solid rgba(0,0,0,.08);background:#fff;font-weight:600;cursor:pointer;font-family:'Alexandria';}
+    .chip.active{background:var(--primrose);color:#fff;border-color:transparent}
+
+    .gallery{display:grid;grid-template-columns:1fr;gap:20px}
+    @media(min-width:600px){.gallery{grid-template-columns:repeat(3,1fr)}}
+    @media(min-width:992px){.gallery{grid-template-columns:repeat(4,1fr)}}
+    .gallery img{aspect-ratio:1/1;object-fit:cover}
+
+    /* Modal (lightbox) */
+    .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:20px;z-index:50}
+    .lightbox img{max-height:90vh}
+
+    /* Steps */
+    .steps{counter-reset:step}
+    .step{display:flex;gap:.8rem;align-items:flex-start;margin-bottom:16px;}
+    .step:before{counter-increment:step;content:counter(step);width:34px;height:34px;border-radius:50%;background:var(--lime);color:#fff;display:grid;place-items:center;font-weight:800;flex:0 0 34px}
+
+    /* Testimonials */
+    .t-wrap{display:grid;gap:1rem}
+    .t{background:#fff;border:1px solid rgba(0,0,0,.06);padding:16px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .stars{color:#f7b500}
+
+    /* FAQ */
+    details{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:var(--radius);padding:12px 16px}
+    details+details{margin-top:8px}
+    summary{cursor:pointer;font-weight:700}
+
+    /* CTA banner */
+    .cta-banner{background:linear-gradient(135deg,var(--primrose),var(--pinktone));color:#fff;border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+
+    /* Footer */
+    footer{background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.02));padding:30px 0;color:#555}
+
+    /* Reveal animations */
+    .reveal{opacity:0;transform:translateY(14px);transition:.6s ease}
+    .reveal.show{opacity:1;transform:none}
+
+    /* Desktop tweaks */
+    @media(min-width:900px){
+      .hero{grid-template-columns:1.2fr .8fr}
+      .grid-2{grid-template-columns:1fr 1fr}
+      .grid-3{grid-template-columns:repeat(3,1fr)}
+      .hero-card{padding:1.2rem 1.4rem}
+    }
+
+    /* Floating Facebook button */
+    .float-fb{position:fixed;left:14px;bottom:14px;z-index:60}
+    .float-fb .btn{background:linear-gradient(135deg,var(--lime),#89a155);color:#fff}
+
+    /* Back to top */
+    .to-top{position:fixed;right:14px;bottom:14px;display:none;z-index:60}
+    .to-top.show{display:block}
+  </style></head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"><i class="fa-solid fa-hands"></i></div>
+        <div>
+          <h1>Lally Crochet</h1>
+          <small><strong>لينا كمال</strong></small>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="#gallery"><i class="fa-regular fa-images"></i></a>
+        <a class="btn btn-primary" href="#order"><i class="fa-solid fa-bag-shopping"></i></a>
+      </div>
+    </div>
+  </header>  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="reveal">
+        <div class="hero-badges">
+          <span class="badge"><i class="fa-solid fa-heart"></i> يُحاك بحب</span>
+          <span class="badge"><i class="fa-solid fa-gift"></i> هدايا مخصصة</span>
+          <span class="badge"><i class="fa-solid fa-leaf"></i> خامات ناعمة وآمنة</span>
+        </div>
+        <h2 class="title">كروشيه يدوي فريد يعكس ذوقك — 
+          <span class="emph">كل غرزة تحكي حكاية</span></h2>
+        <p class="subtitle">اختاري من التصاميم الجاهزة أو أطلبي تصميمك الخاص بالألوان والمقاسات التي تُحبين. إنتاج محدود شهريًا لضمان الجودة.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#gallery"><i class="fa-regular fa-images"></i> شاهد/ي الأعمال</a>
+          <a class="btn btn-ghost" href="#order"><i class="fa-solid fa-wand-magic-sparkles"></i> اطلب تصميمًا خاصًا</a>
+        </div>
+        <div class="hero-card" style="margin-top:12px">
+          <strong>ضمان الرضا 100%</strong> — تعبئة هدايا أنيقة عند الطلب.
+        </div>
+      </div>
+      <div class="reveal">
+        <img src="https://chubbiesbyash.com/wp-content/uploads/2024/12/photo_2024-12-23_12-33-33.jpg" alt="كروشيه يدوي" loading="lazy">
+      </div>
+    </section><!-- WHY US -->
+<section id="why" class="container">
+  <h3 class="section-title reveal">لماذا <span class="emph">Lally Crochet</span>؟</h3>
+  <div class="grid grid-3">
+    <div class="card reveal"><div class="icon"><i class="fa-solid fa-star"></i></div><h4>تفاصيل متقنة</h4><p>حِرفية عالية بكل قطعة لضمان نعومة، تماسك، وإنهاء نظيف يظهر فخامة الهدية.</p></div>
+    <div class="card reveal"><div class="icon"><i class="fa-solid fa-palette"></i></div><h4>ألوان تُشبهك</h4><p>اختيارات واسعة من الألوان المختلفة و المتناغمة مع بعضها البعض.</p></div>
+    <div class="card reveal"><div class="icon"><i class="fa-solid fa-truck"></i></div><h4>تسليم مُنظّم</h4><p>جدولة واضحة للتسليم ومتابعة لكل طلب — نقدم إنتاجًا محدودًا شهريًا لنعطي كل قطعة وقتها.</p></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="container">
+  <h3 class="section-title reveal">المعرض — أعمال يمكن تنفيذها حسب الطلب</h3>
+  <div class="filters reveal">
+    <button class="chip active" data-filter="all">الكل</button>
+    <button class="chip" data-filter="soft">إكسسوارات/لطائف</button>
+    <button class="chip" data-filter="decor">ديكور منزلي</button>
+    <button class="chip" data-filter="kids">أطفال/هدايا</button>
+  </div>
+  <div class="gallery" id="galleryGrid">
+    <!-- Each item has a category tag for simple filtering -->
+    <img class="g-item soft" src="https://isv.prod.lovecrafts.co/v1/images/081ad790b86c063f1ddc06c698de174d/8a7dfa11-684a-45c8-ab83-cf56a8ee11b2.jpg/0/*/412x412" alt="عمل كروشيه 1" loading="lazy">
+    <img class="g-item soft" src="https://isv.prod.lovecrafts.co/v1/images/c864479e735f12e7014f28a119ca6c3a/748d74e2-e23f-458a-a5e1-88aa08939efb.jpeg/0/*/412x412" alt="عمل كروشيه 2" loading="lazy">
+    <img class="g-item kids" src="https://isv.prod.lovecrafts.co/v1/images/e38f3f9e161d26854c5176769cdb0e0b/d0fe1d45-6c20-4afa-a036-d8289897b479.jpg/0/*/412x412" alt="عمل كروشيه 3" loading="lazy">
+    <img class="g-item decor" src="https://isv.prod.lovecrafts.co/v1/images/4586a2365f41abd1590d692eafb002a1/27a43459-c60c-44a2-b706-8933ac02ecce.jpg/0/*/412x412" alt="عمل كروشيه 4" loading="lazy">
+    <img class="g-item soft" src="https://isv.prod.lovecrafts.co/v1/images/a13abdc4a0db85dd38898df14ea8cd1a/b0773cd6-19c0-4ead-a6e5-4cc737259d1e.jpg/0/*/412x412" alt="عمل كروشيه 5" loading="lazy">
+    <img class="g-item decor" src="https://isv.prod.lovecrafts.co/v1/images/84e19e93e03dfbaa21f2907e536fa0d4/385fe621-f54f-444d-a786-2aec739c39cb.png/0/*/412x412" alt="عمل كروشيه 6" loading="lazy">
+    <img class="g-item soft" src="https://isv.prod.lovecrafts.co/v1/images/bbf8030a20c15d2cdc917f9104e44138/9bf76bf6-ed96-4a93-ba52-53a23f1b2049.jpg/0/*/412x412" alt="عمل كروشيه 7" loading="lazy">
+    <img class="g-item kids" src="https://isv.prod.lovecrafts.co/v1/images/442d69df02c062244ca479074865ec4f/c48fd379-d1a9-41ac-8628-eda90cb8b0ba.jpeg/0/*/412x412" alt="عمل كروشيه 8" loading="lazy">
+    <img class="g-item decor" src="https://isv.prod.lovecrafts.co/v1/images/974b32be67503060984e94bea88d92a7/8fa6b5d8-64aa-4326-913c-5664abb7abfa.jpg/0/*/412x412" alt="عمل كروشيه 9" loading="lazy">
+    <img class="g-item soft" src="https://isv.prod.lovecrafts.co/v1/images/ce9b2c7230feb04b4d6ccc1870b454f0/2733b966-2da7-4754-8ca0-8db4a368c2b9.jpeg/0/*/412x412" alt="عمل كروشيه 10" loading="lazy">
+    <img class="g-item kids" src="https://isv.prod.lovecrafts.co/v1/images/dae048a9d88581b3908b6a03736ac4af/3ecd958e-beca-499d-b268-a323b669417d.jpg/0/*/412x412" alt="عمل كروشيه 11" loading="lazy">
+    <img class="g-item decor" src="https://isv.prod.lovecrafts.co/v1/images/009f6810ea5f0cfe454e44b73ab03d29/167c5b41-4d5a-4d3f-a4fa-97985ac1fe68.jpg/0/*/412x412" alt="عمل كروشيه 12" loading="lazy">
+    <img class="g-item soft" src="https://isv.prod.lovecrafts.co/v1/images/58b8c6349e80ade3a7b917f4a8d0886d/b37d9639-7abd-420f-9d8f-c1a37d933b9d.jpg/0/*/412x412" alt="عمل كروشيه 13" loading="lazy">
+    <img class="g-item kids" src="https://isv.prod.lovecrafts.co/v1/images/36ad249668210c4a7c2765600776c21e/0334a52a-21f9-4b66-96d3-db7d85be9a3c.jpeg/0/*/412x412" alt="عمل كروشيه 14" loading="lazy">
+    <img class="g-item decor" src="https://isv.prod.lovecrafts.co/v1/images/64025c2bfef00914e0c7dfe4af6dc865/c8f13440-4bbd-473d-96cb-3298aecb8b1c.jpg/0/*/412x412" alt="عمل كروشيه 15" loading="lazy">
+  </div>
+  <p class="reveal" style="margin-top:10px;color:#6b6b6b">* ليست كل القطع من تنفيذنا لكنها أمثلة يمكن طلب تنفيذها حسب الصور والألوان والمقاسات المطلوبة.</p>
+</section>
+
+<!-- ORDER / PROCESS -->
+<section id="order" class="container">
+  <div class="grid grid-2">
+    <div class="reveal">
+      <h3 class="section-title">اطلب/ي تصميمك الخاص — بخطوات بسيطة</h3>
+      <div class="steps">
+        <div class="step card"><div><strong>اختيار التصميم</strong><br><small>صورة من المعرض أو فكرة جديدة.</small></div></div>
+        <div class="step card"><div><strong>تخصيص الألوان والمقاس</strong><br><small>نقترح لوحة تناسب المناسبة (مواليد، زفاف، ديكور…)</small></div></div>
+        <div class="step card"><div><strong>تأكيد السعر والموعد</strong><br><small>أسعار عادلة + تحديثات أثناء التنفيذ.</small></div></div>
+        <div class="step card"><div><strong>التغليف والتسليم</strong><br><small>تغليف هدايا أنيق وخيار بطاقة إهداء مجانية.</small></div></div>
+      </div>
+      <div class="cta" style="margin-top:10px">
+        <a class="btn btn-primary" target="_blank" href="https://www.facebook.com/share/178ZUY4DsE/"><i class="fa-brands fa-facebook-messenger"></i> راسلنا عبر فيسبوك</a>
+        <a class="btn btn-ghost" href="#faq"><i class="fa-regular fa-circle-question"></i> الأسئلة الشائعة</a>
+      </div>
+      <div class="hero-card" style="margin-top:12px">
+        <i class="fa-solid fa-circle-exclamation"></i> ملاحظة: <strong>عدد الطلبات محدود شهريًا</strong>— اطلب/ي الشكل الآن لتحديد تاريخ تسليم مناسب.
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="cta-banner">
+        <h4 style="margin:0">هدية قادمة قريبًا؟ 🎀</h4>
+        <p style="margin:0">نقترح لك باقة جاهزة (تصميم + تغليف + بطاقة إهداء) خلال موعد متفق عليه. مثالي للمولود الجديد وحفلات الخطوبة.</p>
+        <a class="btn btn-ghost" href="#gallery"><i class="fa-solid fa-wand-magic-sparkles"></i> اختر/ي من المعرض</a>
+      </div>
+      <img style="margin-top:10px" src="https://ponycraftstore.com/cdn/shop/articles/1655203009crochet.jpg?v=1715172572" alt="حياكة كروشيه" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="container" id="about">
+  <div class="grid grid-2">
+    <div class="reveal">
+      <img src="https://i.postimg.cc/hPr5XZZm/FB-IMG-1755268027011.jpg" alt="لينا كمال — Lally Crochet" loading="lazy">
+    </div>
+    <div class="reveal">
+      <h3 class="section-title">عن لينا كمال</h3>
+      <p>أسست <strong>Lally Crochet</strong> بدافع شغف حقيقي بالحياكة اليدوية. اهتم بالتفاصيل الصغيرة التي تصنع الفرق — من اختيار الخيوط الناعمة ذات الجودة العالية إلى اللمسة النهائية الأنيقة. هدفي أن تصلك القطعة وكأنها صُمّمت لك وحدك.</p>
+      <ul>
+        <li>تصاميم أصلية + تنفيذ حسب الطلب</li>
+        <li>اقتراح ألوان يليق بالمناسبة والديكور</li>
+        <li>تحديثات مستمرة أثناء التنفيذ</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="container" id="testimonials">
+  <h3 class="section-title reveal">قالوا عنّا</h3>
+  <div class="t-wrap grid grid-3">
+    <div class="t reveal"><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>“القطعة أجمل من الصور! التغليف كان مرتب وبطاقة الإهداء لمسة راقية.”</p><small>— مي أحمد</small></div>
+    <div class="t reveal"><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div><p>“اخترنا الألوان مع لينا وكانت صبورة جدًا. وصل الطلب في الموعد.”</p><small>— آمنة محمد</small></div>
+    <div class="t reveal"><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>“تفاصيل متقنة، مناسبة كهدية مولود. أنصح بها.”</p><small>— سارة حسين</small></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="container" id="faq">
+  <h3 class="section-title reveal">الأسئلة الشائعة</h3>
+  <details class="reveal"><summary>كم يستغرق التنفيذ؟</summary><p>يعتمد على حجم وتعقيد القطعة. عادةً 3–10 أيام للقطع الصغيرة والمتوسطة. سنخبرك بموعد تقديري قبل التأكيد.</p></details>
+  <details class="reveal"><summary>هل يمكن تعديل الألوان بعد بدء العمل؟</summary><p>نعم في الفترة الأولى من التنفيذ. نُرسل لك تحديثات وصور مبكرة للتأكيد قبل الإكمال.</p></details>
+  <details class="reveal"><summary>كيف يتم الدفع والتسليم؟</summary><p>دفعة تأكيد بسيطة عند الطلب، والباقي عند التسليم. التوصيل متاح داخل المدينة، والشحن متوفر بتكلفة إضافية.</p></details>
+</section>
+
+<!-- FINAL CTA -->
+<section class="container">
+  <div class="cta-banner reveal">
+    <h3 style="margin:0">جاهز/ة تبدأ/ي؟</h3>
+    <p style="margin:0">أرسلي لنا الصورة أو الفكرة، وسنقترح عليك الألوان والمقاسات المثالية ونُحدد الموعد. جودة مضمونة وتغليف أنيق.</p>
+    <div class="cta">
+      <a class="btn btn-white btn-ghost" target="_blank" href="https://www.facebook.com/share/178ZUY4DsE/"><i class="fa-brands fa-facebook"></i> تواصل/ي الآن</a>
+      <a class="btn btn-primary" href="#gallery"><i class="fa-regular fa-images"></i> تصفح/ي المعرض</a>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="container">
+      <div class="grid grid-2">
+        <div>
+          <strong>Lally Crochet</strong> — لينا كمال<br>
+          <small>كل غرزة… حكاية ♥</small>
+        </div>
+        <div style="text-align:start">
+          <a target="_blank" href="https://www.facebook.com/share/178ZUY4DsE/" class="btn btn-ghost"><i class="fa-brands fa-facebook"></i> Facebook</a>
+        </div>
+      </div>
+      <p style="margin-top:10px;color:#7a7a7a">© <span id="year"></span> Lally Crochet. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>  <!-- Floating Buttons -->  <div class="float-fb">
+    <a class="btn" target="_blank" href="https://www.facebook.com/share/178ZUY4DsE/"><i class="fa-brands fa-facebook-messenger"></i> تحدثي معنا</a>
+  </div>
+  <a href="#top" class="btn to-top" id="toTop"><i class="fa-solid fa-arrow-up"></i></a>  <div class="lightbox" id="lightbox"><img alt="" src=""/></div>  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Reveal on scroll
+    const revealEls = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target);} });
+    },{threshold:.1});
+    revealEls.forEach(el=>io.observe(el));
+
+    // Back to top
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll',()=>{
+      if(window.scrollY>500){toTop.classList.add('show')} else {toTop.classList.remove('show')}
+    });
+
+    // Lightbox
+    const lb = document.getElementById('lightbox');
+    lb.addEventListener('click',()=>{lb.style.display='none';lbImg.src=''});
+
+    // Filters
+    const chips = document.querySelectorAll('.chip');
+    const items = document.querySelectorAll('.g-item');
+    chips.forEach(c=>c.addEventListener('click',()=>{
+      chips.forEach(x=>x.classList.remove('active')); c.classList.add('active');
+      const f = c.dataset.filter;
+      items.forEach(it=>{
+        it.style.display = (f==='all' || it.classList.contains(f)) ? '' : 'none';
+      })
+    }))
+  </script></body>
+</html>
